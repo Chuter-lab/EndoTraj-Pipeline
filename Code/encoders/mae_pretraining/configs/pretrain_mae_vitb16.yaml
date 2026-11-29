@@ -1,0 +1,41 @@
+# EndoTraj - MAE pretraining config (ViT-B/16)
+# Full-VRAM run on a >=24 GB CUDA GPU (Ampere or newer for bf16 + flash-attention).
+
+run_name: endotraj_mae_vitb16_v1
+seed: 0
+
+model:
+  backbone: vit_base_patch16_224
+  mask_ratio: 0.75            # encoder sees 25% of tokens -> memory-light
+  # NOTE: the time-delta token is a Stage-2 (longitudinal) feature and is NOT
+  # used in frame-level MAE pretraining, where it would be a no-op. It is
+  # configured in the Stage-2 finetune config, not here.
+
+data:
+  # scratch_root is a local working copy of the datasets used during a run.
+  # ssl_corpus values document the dataset SOURCE roots for reference only;
+  # actual loading reads the built manifest (Input/derived/manifest.csv), not
+  # these paths. Point them at your local copies of the public datasets (README).
+  scratch_root: Input/mae_scratch   # set to your local working copy
+  ssl_corpus:
+    # all 7,157 CPTS specular frames (calibration + Thumbs.db excluded by the builder)
+    cpts: /path/to/CPTS
+    # external specular set: 385 .tiff
+    external_specular: /path/to/external_specular/data
+  image_size: 224             # resize for the SSL MAE encoder. (The ECD head instead
+                              # scale-normalizes each frame via the calibration graticule -
+                              # see ECDFrameDataset / ecd.target_px_per_cell.)
+  num_workers: 8
+
+train:
+  host: gpu                   # any >=24 GB Ampere+ CUDA GPU
+  precision: bf16
+  flash_attention: true
+  batch_size: 256
+  grad_checkpointing: false   # ViT-B fits comfortably on 24 GB; enable for ViT-L
+  epochs: 800                 # placeholder (ImageNet-MAE default); re-tune for a
+                              # ~7.5k-frame set via a short sweep before the full run.
+  optimizer: adamw
+  base_lr: 1.5e-4
+  weight_decay: 0.05
+  warmup_epochs: 40

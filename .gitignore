@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+*.swp
+*~
+
+# Inputs and outputs are never committed: the CPTS release tables, the eye-level tables
+# built from them, the embedding tables, images, weights and every result file.
+Input/
+Output/
+*.csv
+*.tsv
+*.parquet
+*.json
+!.zenodo.json
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+*.npy
+*.npz
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.memmap
+*.zip
+*.tar.gz
+*.log

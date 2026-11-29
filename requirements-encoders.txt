@@ -1,0 +1,15 @@
+# Image representation extraction (Code/encoders). Needs a CUDA GPU.
+# The original extraction environment was not version-locked; these are the packages the
+# scripts import.
+torch
+torchvision
+timm
+pyyaml
+h5py
+numpy
+pandas
+pillow
+scikit-learn
+matplotlib
+huggingface_hub
+opencv-python-headless   # optional, used by image_preproc_clean_v10.py and by clean_dataset.py (inpaint step)

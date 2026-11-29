@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "EndoTraj-Pipeline"
+type: software
+license: MIT
+authors:
+  - family-names: Chuter
+    given-names: Benton
+    orcid: "https://orcid.org/0000-0002-0354-0569"
+  - family-names: Joe
+    given-names: Chelsea
+  - family-names: Jablonski
+    given-names: Monica M.
+  - family-names: Gensheimer
+    given-names: William G.
+repository-code: "https://github.com/Chuter-lab/EndoTraj-Pipeline"
+preferred-citation:
+  type: article
+  title: "Donor endothelial grading and specular images did not measurably improve graft-failure prediction over a clinical reference in the Cornea Preservation Time Study"
+  authors:
+    - family-names: Chuter
+      given-names: Benton
+    - family-names: Joe
+      given-names: Chelsea
+    - family-names: Jablonski
+      given-names: Monica M.
+    - family-names: Gensheimer
+      given-names: William G.
+  journal: "Frontiers in Medicine"
+  volume: 13
+  start: 1993740
+  year: 2026
+  doi: "10.3389/fmed.2026.1993740"

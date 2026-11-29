@@ -1,0 +1,10 @@
+# Analysis environment (Code/merged), Python 3.9. These are the packages the analysis
+# imports, at the versions of the release check's environment; requirements.lock.txt is that
+# environment's full pip freeze.
+numpy==2.0.2
+pandas==2.3.3
+pyarrow==21.0.0
+scipy==1.13.1
+scikit-learn==1.5.2
+scikit-survival==0.23.1
+lifelines==0.30.0
