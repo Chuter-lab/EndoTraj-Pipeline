@@ -7,6 +7,9 @@ Analysis code for
 > Preservation Time Study. *Front. Med.* 2026;13:1993740.
 > [doi:10.3389/fmed.2026.1993740](https://doi.org/10.3389/fmed.2026.1993740)
 
+Version 1.0.0 of this code is archived at Zenodo:
+[doi:10.5281/zenodo.24651487](https://doi.org/10.5281/zenodo.24651487).
+
 The study asks whether the eye bank's recorded morphology grading of a donor cornea, or a
 learned representation of the donor specular image, adds prognostic information about
 endothelial keratoplasty graft failure beyond a clinical reference model that already holds

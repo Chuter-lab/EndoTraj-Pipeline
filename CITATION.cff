@@ -3,16 +3,13 @@ message: "If you use this code, please cite the article below."
 title: "EndoTraj-Pipeline"
 type: software
 license: MIT
+version: "1.0.0"
+doi: "10.5281/zenodo.24651487"
+date-released: "2026-11-29"
 authors:
   - family-names: Chuter
     given-names: Benton
     orcid: "https://orcid.org/0000-0002-0354-0569"
-  - family-names: Joe
-    given-names: Chelsea
-  - family-names: Jablonski
-    given-names: Monica M.
-  - family-names: Gensheimer
-    given-names: William G.
 repository-code: "https://github.com/Chuter-lab/EndoTraj-Pipeline"
 preferred-citation:
   type: article

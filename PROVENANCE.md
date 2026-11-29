@@ -85,14 +85,14 @@ Source repo: Chuter-lab/EndoTraj
 
 Transform applied: analysis scripts from Chuter-lab/EndoTraj and encoder scripts from the previous Chuter-lab/EndoTraj-Pipeline had private paths replaced by environment variables and repository-relative defaults, machine names and storage paths removed from comments and strings, and an unused diagnostic and the superseded study's scripts dropped, and the external pretraining set's name replaced by a neutral label, with no computation changed.
 
-Tree digest (sha256): 26ddcfa502fa560eeda6403b253066b33566b901dd7049396cf029f0b2bb0a2d
+Tree digest (sha256): 817870607c4f06abf4d49e392d7f7d4e8755665d80cb8707b4ccaed7285e38ef
 
 Per-file sha256 of every shipped file except this one (PROVENANCE.md cannot record its own
 hash), as printed by `git ls-files -z | grep -zv '^PROVENANCE.md$' | LC_ALL=C sort -z | xargs -0 sha256sum`.
 The tree digest is the sha256 of these lines.
 
     bac6e2a4bc732f90581904aed4920cfcc5a67cb763fa2f8dab3c600eb97eb906  .gitignore
-    d9582177a99be259f0082003d14bf226634a8087bbf0acc4db3f93975b3df563  CITATION.cff
+    362a156d6abe28c72057fb2c3773154986b9c3e6c62f69353c01e827d5485ff3  CITATION.cff
     22e2432ceb3471cb972a6667e03c0a00d8c099dec93f323cd5b0f4310c4f779b  Code/encoders/01_extract_features_clean.py
     df9d322cb9b7ed4e0642388aee87118502167fe6538e81628cc45580f96c4dec  Code/encoders/07_virchow2_adv_invariant.py
     c35b6921fbc10c4d2424386f407933308ccbeb11cffc7264bd7f087b4335e050  Code/encoders/README.md
@@ -140,7 +140,7 @@ The tree digest is the sha256 of these lines.
     d1cd9f7eb0d9f013081ab256fe125db959a29989c184ff0d2f2df1535a4ca4ec  Code/merged/within_fold_gate.py
     b5ec8be74463be480e700629e3deef39198ba405871e616d0e4743fa2cfc3fc9  Code/run_all.sh
     47aeb50a7cd68f526cf17d17f84eddb40e0201b58d425d73914ff10e7fffcaff  LICENSE
-    14d29cbfbb045d4694beae4d9dc6d63aadc5ee2664982a516b697c08d65f287c  README.md
+    96caba5c2a48256282228f1100f156be5bfca8052f8347ff7f8e1ccec1fb9dd4  README.md
     c73440b30d8298b36d52b8a60db4a205e0d367f5618512d379175f079a293660  docs/number_to_script.md
     316eeef9205069a1b7699ba723751c4bda51bd3f28299cc0d08ab4f7fea858dc  requirements-encoders.txt
     7879d61d95317c94ff938ca5102c1d4e5711198c63d05bd829e7c5ac03b181b9  requirements.lock.txt
